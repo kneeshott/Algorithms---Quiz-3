@@ -14,7 +14,7 @@ public:
             dependentCourses[requiredCourse].push_back(course);
             remainingPrerequisites[course]++;
         }
-
+        // courses with no prereqs
         for (int i = 0; i < numCourses; i++) {
             if (remainingPrerequisites[i] == 0) {
                 availableCourses.push(i);
